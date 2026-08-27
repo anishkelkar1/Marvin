@@ -89,7 +89,7 @@ const context = {
       draft: input.draft,
     },
   },
-  repo: { owner: 'odysseus-dev', repo: 'odysseus' },
+  repo: { owner: 'marvin-dev', repo: 'marvin' },
 };
 const core = {
   warning: (message) => calls.push({ method: 'warning', message }),
